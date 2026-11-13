@@ -1,0 +1,21 @@
+//It is an open source end to end open testing framework for web application.
+//It is developed by microsoft
+//purpose of playwright
+//1.used for automating web application
+//2.used for end to end testing(from starting to ending or e2e)
+//3.cross browser testing
+//4.UI validation(user interface)
+//5.API testing support
+//google chrome, safari web page(web kit), mozilla firefox,edge
+//Playwright is designed fo javascript
+//playwight is most promoted now. Because selenium has a concept called wait which we need to provide manually.But playwright has it internally(Automatically).
+//The waiting time will be 10 or 20s if we need more we need to provide manually.
+//6.faster execution
+//7.headless and headed execution.
+//headless---We cannot view UI while executing the testing.Result can be viewed in terminal.Playwright bidefaulf operates in headless execution. 
+//headed--- If we need to view Ui then headed mode need to use.
+//8.Parallel execution---Multiple testcases at a time.
+//9.Screenshot and video capturing:- Whenever a test case fail (or pass) we coud take screenshort of the browser's current status.In selenium there is only screenshot no video capturing
+//but both are possible in playwright.
+//
+
