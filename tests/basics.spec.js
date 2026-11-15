@@ -13,4 +13,5 @@ test.only('browser launching using modern way',async({page})=>{  //.only will ex
 
 })
 
-// To execute----npx playwright test tests/basics.spec.js
+// To execute----npx playwright test tests/basics.spec.js--headless execution
+//For headed execution------- npx playwright test tests/basics.spec.js --headed-- Then browser will open---Otherwise need to update config file
