@@ -15,9 +15,17 @@ test('handling dropdown in playwright',async ({page})=>{
 //check box---We can select multiple options at a time
 //we need to create web element for the particular action to perform
 //check() and click()---for selection
-test.only('test in checkbox',async ({page})=>{
+//for removing a selection----uncheck(),click()
+test('test in checkbox',async ({page})=>{
     await page.goto('https://www.webdriveruniversity.com/Dropdown-Checkboxes-RadioButtons/index.html')
     const checkbox=page.locator('//input[@value="option-1"]')
     //await checkbox.check()
     await checkbox.click()
+    await checkbox.uncheck()
+})
+//Radio button--we can select the option one at a time
+test.only('Test Radio button',async({page})=>{
+    await page.goto('https://www.webdriveruniversity.com/Dropdown-Checkboxes-RadioButtons/index.html')
+    const radiobutton= page.locator('//input[@value="yellow"]')
+    await radiobutton.click()
 })
