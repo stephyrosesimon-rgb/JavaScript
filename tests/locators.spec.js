@@ -69,5 +69,4 @@ test.only('Assignment',async({page})=>{
     const gettotal=page.locator('#button-two')
     await gettotal.click()
 
-
 })

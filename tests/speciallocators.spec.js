@@ -3,8 +3,8 @@
 2.getByText()
 3.getByLabel
 4.getByPlaceholder
-5.getByTextid()
-6.getByAlttest()
+5.getByTestid()
+6.getByAltText()
 7.getByTitle
 usaually we use the first 4 locators
 Two types of application:
@@ -19,6 +19,12 @@ page.getByRole('role',{name:""})
 2.getByText():It is a special locator in playwright used to locate an element based on the text visible on the webpage
 3.getByLabel:Used to locate form elements checkbox, radio button etc...using their accessible label 
 4.getByplaceholder:used to locate an input element using placeholder attribute
+5.getByTestId:It is used to locate an element using a test id
+eg:<button data-testid="login-button">Login</button>
+6.getByAltText:used to  locate an element using alt attribute, mainly for images
+eg:<img src="logo.png" alt="company logo">
+7.getByTitle:used to locate an element using it title attribute
+eg:<button title="Close">X</button>
 */ 
 import { test } from '@playwright/test'
 
@@ -50,4 +56,16 @@ test.only('getByplaceholder',async ({page})=>{
     const showmessage=page.getByText('Show Message')//Because there is no placceholder
     await showmessage.click()
 
+})
+test('getByTestId', async ({page})=>{
+    await page.goto('https://selenium.qabible.in/simple-form-demo.php')
+    const loginbutton=page.getByTestId('login-button')
+})
+test('getByAltText', async ({page})=>{
+    await page.goto('https://selenium.qabible.in/simple-form-demo.php')
+    const loginbutton=page.getByAltText('company logo')
+})
+test('getByTitle',async ({page})=>{
+    await page.goto('https://selenium.qabible.in/simple-form-demo.php')
+    const button=page.getByTitle("Close")
 })
