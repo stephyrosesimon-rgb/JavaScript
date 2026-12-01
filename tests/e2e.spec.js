@@ -3,7 +3,6 @@
 import {test,expect} from '@playwright/test'
 test('End to End Testing',async({page})=>{
     await page.goto('https://www.saucedemo.com/')
-   // await page.waitForLoadState('networkidle')
     await expect(page).toHaveTitle('Swag Labs')
     const username=page.getByPlaceholder('Username')
     await username.fill('standard_user')
