@@ -1,14 +1,22 @@
 import {test,expect} from '@playwright/test'
+import { Loginpage } from '../Pages/loginpage'
+
 test('user is trying to login with valid credentials',async({page})=>{
-    await page.goto('https://www.saucedemo.com/')
-    await expect(page).toHaveTitle('Swag Labs')
-    const username=page.getByPlaceholder('Username')
-    await username.fill('standard_user')
-    const password=page.getByPlaceholder('Password')
-    await password.fill('secret_sauce')
-    await page.locator('#login-button').click()
-    await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html')
-    await expect(page.locator('.inventory_list')).toBeVisible()
+    //await page.goto('https://www.saucedemo.com/')
+    //await expect(page).toHaveTitle('Swag Labs')
+    //const username=page.getByPlaceholder('Username')
+    //await username.fill('standard_user')
+    //const password=page.getByPlaceholder('Password')
+    //await password.fill('secret_sauce')
+    //const button=page.locator('#login-button')
+    //await button.click()
+    //await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html')
+    //await expect(page.locator('.inventory_list')).toBeVisible()
+    const lp_obj=new Loginpage(page)
+    await lp_obj.navigatetoapplication()
+    await lp_obj.logindata()
+    await lp_obj.verfiyinventorypageassertion()
+
         
 })
 test('user is trying to login with invalid username',async({page})=>{
@@ -32,7 +40,7 @@ test('user is trying to login with invalid password',async({page})=>{
     await expect(page.locator('[data-test="error"]')).toHaveText('Epic sadface: Username and password do not match any user in this service')
 })
 
-test.only('user is trying to login with invalid credentials',async({page})=>{
+test('user is trying to login with invalid credentials',async({page})=>{
     await page.goto('https://www.saucedemo.com/')
     const username=page.getByPlaceholder('Username')
     await username.fill('standard')
@@ -42,3 +50,10 @@ test.only('user is trying to login with invalid credentials',async({page})=>{
     await expect(page.locator('h3[data-test="error"]')).toHaveText('Epic sadface: Username and password do not match any user in this service')
 
 })
+
+/*pom--page object model.There will be 2 files required for doing a spec file. Page file and spec file.
+The technique of writing into two files such as page file and spec file is called as POM
+POM is a designing technique.POM is used for maintaining and improving the understandbility of code.
+Page files---locate web element and perform actions.
+spec file--method calling and value inputing...Use the same name as that of the web page..Like for login page..give login.spec
+use same name for both page file and spec file. */
