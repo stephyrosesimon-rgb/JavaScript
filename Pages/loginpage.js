@@ -11,13 +11,15 @@ export class Loginpage{
     async navigatetoapplication(){
         await this.page.goto('https://www.saucedemo.com/')
     }
-    async logindata(){
-        await this.username.fill('standard_user')
-        await this.password.fill('secret_sauce')
+    async logindata(usernamevalue,passwordvalue){
+        await this.username.fill(usernamevalue)
+        await this.password.fill(passwordvalue)
         await this.button.click()
     }
     async verfiyinventorypageassertion(){
         await expect(this.page).toHaveURL('https://www.saucedemo.com/inventory.html')
     }
-
+    async wrongcredentialsassertion(){
+        await expect(this.page.locator('[data-test="error"]')).toHaveText('Epic sadface: Username and password do not match any user in this service')
+    }
 }
