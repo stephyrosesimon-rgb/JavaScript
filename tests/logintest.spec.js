@@ -3,7 +3,7 @@ import { Loginpage } from '../Pages/loginpage'
 import data from '../utils/logincredentials.json' with {type:'json'}//here data is just a variable.we can use other names too.
 
 
-test('user is trying to login with valid credentials',async({page})=>{
+test.only('user is trying to login with valid credentials',async({page})=>{
     //await page.goto('https://www.saucedemo.com/')
     //await expect(page).toHaveTitle('Swag Labs')
     //const username=page.getByPlaceholder('Username')
@@ -80,3 +80,9 @@ Page files---locate web element and perform actions.
 spec file--method calling and value inputing...Use the same name as that of the web page..Like for login page..give login.spec
 use same name for both page file and spec file. 
 Instead of hardcoding we can use excel or jason. We don't prefer excel because it has to be convereted to jason.*/
+//allure report--It is a test reporting tool that gives you a detailed and visuality rich report for your playwright execution.
+//how many test passed, reason for failure, timing for execution
+//allure report generation---First execute the test case
+//npx allure generate ./allure-results----cmd for generating allure report
+//npx allure open ./allure-report--For opening the report
+//npx allure generate ./allure-results--clean
