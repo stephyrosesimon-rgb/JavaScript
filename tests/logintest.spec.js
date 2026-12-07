@@ -86,3 +86,6 @@ Instead of hardcoding we can use excel or jason. We don't prefer excel because i
 //npx allure generate ./allure-results----cmd for generating allure report
 //npx allure open ./allure-report--For opening the report
 //npx allure generate ./allure-results--clean
+//both screenshot and video capturing possible.
+//when a test case is failed then we use screenshot and video capturing.Video capturing is possible throughout the process
+
