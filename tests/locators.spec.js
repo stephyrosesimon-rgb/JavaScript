@@ -60,7 +60,7 @@ const showmessagebutton4=page.locator('//button[starts-with(text(),"Show ")]')
 })
 
 //Assignment
-test.only('Assignment',async({page})=>{
+test('Assignment',async({page})=>{
     await page.goto('https://selenium.qabible.in/simple-form-demo.php')
     const valueA=page.locator('#value-a')
     await valueA.fill("3")

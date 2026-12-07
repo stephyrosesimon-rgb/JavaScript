@@ -21,7 +21,7 @@ test('handling confirming alert',async({page})=>{
  await page.locator('//button[@onclick="jsConfirm()"]').click()
 })
 
-test.only('handling prompt alert', async({page})=>{
+test('handling prompt alert', async({page})=>{
     await page.goto('https://selenium.qabible.in/javascript-alert.php')
     page.on('dialog', async promptalert=>{
         expect(promptalert.message()).toBe('Please enter your name')

@@ -24,7 +24,7 @@ test('test in checkbox',async ({page})=>{
     await checkbox.uncheck()
 })
 //Radio button--we can select the option one at a time
-test.only('Test Radio button',async({page})=>{
+test('Test Radio button',async({page})=>{
     await page.goto('https://www.webdriveruniversity.com/Dropdown-Checkboxes-RadioButtons/index.html')
     const radiobutton= page.locator('//input[@value="yellow"]')
     await radiobutton.click()

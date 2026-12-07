@@ -1,5 +1,5 @@
 import {test} from '@playwright/test'
-test.only('locator exercise',async ({page})=>{
+test('locator exercise',async ({page})=>{
     await page.goto('https://groceryapp.uniqassosiates.com/admin/login')
     const username=page.getByPlaceholder('Username')
     await username.fill('admin')

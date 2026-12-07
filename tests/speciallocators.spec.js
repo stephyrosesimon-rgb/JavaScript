@@ -49,7 +49,7 @@ test('getByLabel', async ({page})=>{
     const Entermessage=page.getByLabel('Enter Message')//The text corresponds to the label
 })
 
-test.only('getByplaceholder',async ({page})=>{
+test('getByplaceholder',async ({page})=>{
     await page.goto('https://selenium.qabible.in/simple-form-demo.php')
     const inputmessage=page.getByPlaceholder('Message')
     await inputmessage.fill("Bye")

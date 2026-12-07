@@ -17,7 +17,7 @@ test('Double Click',async({page})=>{
     await mouseover.dblclick()
 })
 
-test.only('Dragg and Drop',async({page})=>{
+test('Dragg and Drop',async({page})=>{
     await page.goto('https://selenium.qabible.in/drag-drop.php')
     const drag=page.locator('//span[text()="Draggable n°1"]')
     const drop=page.locator('#mydropzone')

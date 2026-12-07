@@ -7,7 +7,7 @@ test ('browser launch in playwright',async({browser})=>{
 //context another fixture used to create incognito mode
 //page fixture is used to handle single browser tab.
 //Request fixture used to handle APIs
-test.only('browser launching using modern way',async({page})=>{  //.only will execute only the required code.
+test('browser launching using modern way',async({page})=>{  //.only will execute only the required code.
     await page.goto('https:/selenium.qabible.in/')
 
 
