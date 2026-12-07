@@ -3,7 +3,7 @@ import { Loginpage } from '../Pages/loginpage'
 import data from '../utils/logincredentials.json' with {type:'json'}//here data is just a variable.we can use other names too.
 
 
-test('user is trying to login with valid credentials',async({page})=>{
+test.only('user is trying to login with valid credentials',async({page})=>{
     //await page.goto('https://www.saucedemo.com/')
     //await expect(page).toHaveTitle('Swag Labs')
     //const username=page.getByPlaceholder('Username')
