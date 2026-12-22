@@ -88,4 +88,5 @@ Instead of hardcoding we can use excel or jason. We don't prefer excel because i
 //npx allure generate ./allure-results--clean
 //both screenshot and video capturing possible.
 //when a test case is failed then we use screenshot and video capturing.Video capturing is possible throughout the process
-
+//Codegen:-Its an inbuilt tool in playwright, It will record each actions and generate code.
+//npx playwright codegen https://www.saucedemo.com/-----Here navigate to the url and click on the maximise button then the screen will spilit into two
