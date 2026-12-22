@@ -26,3 +26,51 @@ test('get request to fetch user',async({request})=>{
     console.log(result)
 
 })
+
+//Post is used to create new user.
+
+test('post request to create a new user',async({request})=>{
+    const response=await request.post("https://jsonplaceholder.typicode.com/users",{
+        data:{
+           name:'Jhon',
+           email:'jhon@gmail.com'
+        }
+    })
+    expect(response.status()).toBe(201)
+    const result=await response.json()
+    console.log(result)
+
+})
+
+//Patch:-Used to update particular data of the user
+test('patch request to update particular data of a user',async({request})=>{
+    const response=await request.patch("https://jsonplaceholder.typicode.com/users/1",{
+        data:{
+            email:'abcd@gmail.com'
+        }
+    })
+    expect(response.status()).toBe(200)
+    const result=await response.json()
+    console.log(result)
+})
+
+//put:-used to update entire data of the user
+test('put request to update the entire data of the user',async({request})=>{
+    const response= await request.put("https://jsonplaceholder.typicode.com/users/1",{
+        data:{
+            name:'Jackson Kevin',
+            username:'jsk',
+            email:'jackson@gmail.com'
+        }
+    })
+    expect(response.status()).toBe(200)
+    const result= await response.json()
+    console.log(result)
+})
+
+//delete:used to delete an user
+test('delete request to delete an user',async({request})=>{
+    const response=await request.delete('https://jsonplaceholder.typicode.com/users/1')
+    expect(response.status()).toBe(200)
+})
+//sometimes we will get 204 respponse code...In case of error with 200 then use 204

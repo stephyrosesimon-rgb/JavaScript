@@ -1,0 +1,6 @@
+{
+  name: 'Jackson Kevin',
+  username: 'jsk',
+  email: 'jackson@gmail.com',
+  id: 1
+}
