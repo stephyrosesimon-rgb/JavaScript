@@ -74,3 +74,13 @@ test('delete request to delete an user',async({request})=>{
     expect(response.status()).toBe(200)
 })
 //sometimes we will get 204 respponse code...In case of error with 200 then use 204
+//retry---Sometimes test case pass or fail,such test case are called flaky test case. The mechanism provided for the re-execution of flaky test case is called retry.
+//updated config file with retries 2:---If a test case is failed then it will automatically retries for 2
+//traces:-By using traces we can understand execution flow
+//-Helps to visualize debugging
+//cmd used:-npx playwright show-trace test-results/excelreadlogin-excel-read-using-playwright-chromium/trace.zip
+//All these exercises are done based on excelreadlogin.spec.js
+//Mobile viewports:-How the test case is going to execute in mobile phone
+//All these are done by updating the playwright config file.
+//workers:-used for parallel testing.Parallel testing:- at a time execution of two or more test cases.
+// logintest.spec.js is used for execution here.//This is also updated in config file
