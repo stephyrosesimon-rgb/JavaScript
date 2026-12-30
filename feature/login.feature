@@ -1,4 +1,6 @@
+@login
 Feature:login functionality
+@valid
 Scenario:login with valid credentials
 Given user is on login page
 When user enters valid username and password

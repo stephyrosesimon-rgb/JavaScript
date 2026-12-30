@@ -23,4 +23,11 @@ Before:-Executes before each scenario
 After:- Executes after each scenario
 Beforestep:-Execute before every step
 Afterstep:-Execute after every step
+Bdd tags:-They are used in cucumber to group scenarios.symbol used to represent tags-@
+cmly used tag name ---smoke:-for grouping critical functionality
+                      sanity:-for grouping,bug fixing or new change of codes
+                      regression:- for grouping the previous code after a bug fix or code change 
+
+                      cmd----npx cucumber-js feature/login.feature --require steps-definition/login.steps.js --tags "@valid"
+npx cucumber-js feature/login.feature --require steps-definition/login.steps.js --retry 2
 */

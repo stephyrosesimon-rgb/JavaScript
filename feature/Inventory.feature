@@ -1,8 +1,8 @@
-Feature:Inventory page
-
+Feature:inventory page
+@inventory
 Scenario:Validating inventory item
-Given  User is on application login page
-When User is login with valid "<username>" and "<password>"
+Given User is on application login page
+When User is login with valid "<username>" and "<password>" and click on the login button
 Then user should see "<result>"
 And Inventory item count should be "<count>"
 Examples:

@@ -11,7 +11,7 @@ Given("user is on login page", async function () {
     await page.goto('https://www.saucedemo.com/')
 })
 When('user enters valid username and password',async function(){
-    const username=page.getByPlaceholder('Username')
+   // const username=page.getByPlaceholder('Username')
     await username.fill('standard_user')
     const password=page.getByPlaceholder('Password')
     await password.fill('secret_sauce')
@@ -39,4 +39,6 @@ Then('user gets error message', async function(){
     assert.strictEqual(error,'Epic sadface: Username and password do not match any user in this service')
     await page.close()
 })
+
+
 
